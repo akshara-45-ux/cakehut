@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cakehut</title>
+  <!-- tailwing -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.5.1/flowbite.min.css" rel="stylesheet" />
+
+<link rel="icon" type="image/png" href="data:image/webp;base64,UklGRswJAABXRUJQVlA4IMAJAABwNQCdASrGAMYAPp1Gn0qlo6MhplH7kLATiWNu3V0vPFI1cgwG68IHtl/8X1d7eXnndO4p0v0pHGexuU2EYZF/4wxUmteQB8z+3fsU/tAan4Y4SbciZqjLs8YYPEH9vK4GUvxweVle45yViAhWEsf3TmJuG9TvDJIEnXBGot8DcDWKQknw/rlq95V5b1HNHZi575vGCSRD0mxT8gstZYm+fD04fJLjaAmGGuz/eDhTIAhy2tNshCvOLW/oeaX3pZF2uUUZQMtgu3u3MEMxJi+cYgFqtV8yZOGvKKxw/udqh0ukwFedRBB9NLIUS5FE3Y+sc7rS/MFxaAH8UJew2NyySWZgqwFtsOEvSbzAqXktWQfUZnJKUf+sk19TpyfDLpcdtOdCYh7Mg5U6lqG92RhEmAu3E7wehHFY7wQA322dA/hJ2GEtu7KYaHM/zylmQy3wlkDpEumjFgYi/9MBt2j5/35vgHLvixSWdud0IzfLjOAroTPzdbV5Noxgr0PHN5hekUM18z+UHOGnhjLiOoY7UoF0Yld5D4JTb8neNJPEYVbaSZjfpsr1UdHI7yH4a2z2RD2AAP76AoBNQ6PVfRC327Knsy9uQDZYyIeNUv3MbgSnKftZ2isTIqqDyXXHzL8trRz11GJfLzdWy7MTASs++Fjim09W+pPSktsCOeVleJWfGFYT1PFxd44cgZPJfM6g+qqKu/qphfzC/hIrH1DOyuMG9hYRzrk3PuRW5oeKFfQrr0gC17gxhxQ17n5nZhFwGfmLa2NPb+7mgLKznR8vwoAXMoUxJELZJCNSdYiOBeYnTdU3qS1qceAJHaZAOJTldxv+AvHr8OMkBqJHZPl2Iw1y5a/diCaO4+9twAORc0quUV71kuk9GNLpTkESgOStzIKN5LSFi1J+qN6MaaTStBSoyyaabtOb1tcviSvQy/Sd6CxpKUE3HuqG9Gys2e0AzSji1NZPOjDGGCSuGCeNOcQfudTLCNYcx/YZB1rf39Duq5nh2anD9gf3n8A45Gde6Qk4kesT9/P9xgXBfdyH0UsTOFTNP4cJ9a0AZIhjobz8dm7sTGQrk+2mCqzIt8FHASdFk4Yh+gOTmXgORnwwhAG/Z5Vv2O+ZCXlkKNQ0rx+NBWxEcAu+uSMcG6N3QIbdKuJ7qBSTL4xuQS0yDyLBrffWGSNIluISpFpfAho/Wq7V21ZT073QEohdprcmLxllkTrwGhfZDyOfd5TvUp72Sp8Z78EdnOiynBTYygwSppr0IoSwvmCZ/ChOD5ar+mCnpnn3pz0cJbkO2yNekMikw5x2MsvhqRAzCsVdIpNMzDfosuIB9OzJBUj+nXNs978Id31vFTKsK9BJShY9Gw3JDGacpyUfxYH9KZfo5qfm1I4mM0fCYKZsg1Ey6Jl2T5FAvT+9kSeBuV+6AkMF5ev3Qn5X7fVy5iEJTOMI4oA6y9ruKkOHYy6oXDVrnMOsLDoppOgevB7+988I6QnTmYlEjmcbWVzMM+/AvSzgvr0DDfv4ymh8709TZVt4FSnYZa59eVRYcOGq/ipVYKXBg41ur2aS5O8rZ4F31c+jDf+IqcQJETJkYKGouw8nu4P0nWu1mNZVCyOp1Fq/E0wopL4e9/oknj8zj3uMpTbwoJJRvwN9JQFL2cPdwTsYr0kTjDBr7sbbeqS3ZspPJPdXYLxuE50imvOr9bwgWRJJrC6JpNPbTYx06yVUKzYhbX2NfoNxLDJwVci077CH/3Qn0rcVVdbTEzrViA1iSrsdkgl//u1F81roGGAweSywSKRr2dfbFHCPj3AjmSYKNAMP2aRWtDqTeg0kpfphIacdd54yksy6WpYrgABSuq2E27HCYpvWmMtUIR9182yEp1+9tmTTaWBqSts7hUIqw2E7EHRC7K/8K0kK0IJsnBcQsT7LQOrKY+81IVRZ9KNqGH2ewGGqTUTweMNNTSQw1nMRnvWXbvg93uiNB16dk2rzdrf0jzt6RCZagG+601ayNLqUG6r+S98t/O9LexfjVFFWp+7Bey1HhsEW99QG3eCDhypkb+VOQJZ/zcrFilnKF1UHQBv9J80LsfW0mjN+Z2xyp6ONOI1LoaGhxrWyKr3m9MjEwAY3DUQe6xI5M9YYttJgJXCUensvaFrc2xHa75lk5qGe7hItaEY4Gf7wkOMM9pML+yYYKxLFyXury79ox1HPyoAueNo0Wh26K0ZDsIbhvadSBlF4cdRfLX9QCXxmn86mGArhg+X5hay2Ux4Ox8ol69syR+OgOHTLv1A5hkxMNNtoUP6RYZYczJWflNi1mZLb6anzxXFJ50jUYDI9nPXYK62IZrUCXDNGZhXO9NAJ3U6sgIAcA1olQgLyoG//NeNJWzf1UWHEQ7Cq620TjUq1qtySPU65MSG6WIUt3R0e18LNXZoQQ7g8L+UROvc2S7/h3d5E43BfhMrnOXbhjfT94499qqFKxlZslizLTLPM66LBWnYoU3igTz2DCchb6M+KYw1J4bfbgIU5DNdbHwc7CSQa3Xp0bTsZYb/h982KzfbCbh09yeyTQ5lVOB8ZUAlGA1HiBtc1Q4A3bOwmZsjUSIu+Vek65dfytv9bQlV61bF6IVplf2hCMXvaTCExuZ4eus6ID6K6kwbQRPYdypHlPMUTJndBFD3+AkZu5yDZ25tBa2JliHGOUsElEZaaRdX9vASOOBAvCA35i29wLAsfDz7QDICdRjiUGYjS1M31DFc3urpPE+A6kW373bQLAeNSZ/kJpaHxldB/YLCWC7+eF69HGkoTmbAafYiOFNV3IHvkYiaeNr1jI/JZXnv0dO9L21TlkoAgyl5dExCi1El0lfnUisvGFUcEoEYYuSpI9uYZcY0lEo2IS2BU4auM6ucpnyXx9mYSF2kwXCRYt1kKa35n1UPO90CzlkLt8l+8IVBgq3g7KH5Rj+h02MMalT4AkbVvpvfgxVeydcuo5VupohOv4F7C8+gEAbIsJQZpS+LrNOaLjwrPjAXuGkPQNWEeTImgYNDFxlnUAE25pWS6r5ILDGuhqwjqr69RxpIVqu5Wo+dEXYa1/D3bopXSl/WfmWixuRiDhEzd9k9Lg6Fai8QmzCmQhlv/U5iHYB4p+FZZuo0KXF/1D/obNAqfikOMpYp0qZFInCxReEjSv3L/2Fdf/XdT3fyIHeST31I+1YQ0gsBvBE0GFIFa/WwtmUyBI2z6mqEskJLJLgrN0s+UsU7X1YAVlr95KVl0eGXy7rOfGqkRHaccpl9EngNU0aBY0MFj4eMyGKe6D+DySuCOsjeNrN/sB4nuStwQbTMmeEhgN7y5zTXs1qSFAAAAAAAAAAA=">
+
+</head>
+
+<body>
+
+  <!-- navbar -->
+
+
+
+  <nav class="bg-white border-light-200 dark:bg-light-900">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+      <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img
+          src="https://static.vecteezy.com/system/resources/previews/017/340/380/non_2x/birthday-cake-with-candles-png.png"
+          class="h-8" alt="cake Logo" />
+        <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-red-500">Cake Hut</span>
+      </a>
+      <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+        <button type="button"
+          class="text-white-500 bg-red-400 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 text-center dark:bg-blue-600 dark:hover:bg-orange-700 dark:focus:ring-orange-800">Online
+          Order</button>
+        <button data-collapse-toggle="navbar-cta" type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+          aria-controls="navbar-cta" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M1 1h15M1 7h15M1 13h15" />
+          </svg>
+        </button>
+      </div>
+      <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-cta">
+        <ul
+          class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+          <li>
+            <a href="#"
+              class="block py-2 px-3 md:p-0 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:dark:text-blue-500"
+              aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Product</a>
+          </li>
+          <li>
+            <a href="./aboutus.html"
+              class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">About</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Blog</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- banner  -->
+<section class="mt-6">
+ <div class="relative w-full overflow-hidden">
+    <div class="carousel">
+      <!-- Slide 1 -->
+      <div class="relative h-[400px] md:h-[500px]">
+        <img src="https://www.cakehut.in/image/cache/catalog/2024/banner2024-1-1280x502.jpeg.webp"
+          class="w-full h-full object-cover" alt="Classic Cakes">
+
+        <!-- Overlay Text -->
+        <div class="absolute inset-0 flex flex-col justify-center items-end pr-10 text-right">
+          <br>
+          
+          <p class="text-xl md:text-2xl text-gray-800 font-semibold mb-6">CLASSIC CAKES</p>
+          <button class="bg-red-600 text-white px-5 py-2 rounded-md font-medium hover:bg-red-700 transition" ><a href="#contact">
+            ORDER NOW</a>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div> 
+
+
+
+
+<!-- nextsection -->
+
+
+  <section class=" text-center bg-white-400 mt=6 text-black-900 text-2xl  mt-10 text-3xl">
+    <div class=" ">
+      <h1><i>popular</i></h1>
+      <p><i>Our Exclusive Cakes</i></p>
+    </div>
+    
+       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6 md:px-16">
+        <!-- Card 1 -->
+        <div class="bg-white shadow-lg rounded-2xl overflow-hidden text-center hover:shadow-xl transition">
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="Vanilla Tenderness" class="w-full h-60 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">whiteforest</h3>
+            <p class="text-red-600 font-bold text-lg italic">$20/kg</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white shadow-lg rounded-2xl overflow-hidden text-center hover:shadow-xl transition">
+          <img
+            src="https://th.bing.com/th/id/OIP.NFH4rfMuAmmRn2v1O_WnQwHaHa?w=184&h=184&c=7&r=0&o=7&pid=1.7&rm=3"
+            alt="Strawberry Summer" class="w-full h-60 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Blackforest</h3>
+            <p class="text-red-600 font-bold text-lg italic">$25/kg</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white shadow-lg rounded-2xl overflow-hidden text-center hover:shadow-xl transition">
+          <img
+            src="https://www.basilflorist.com/image/cache/catalog/Cake(2022)/vancho-cake-slice-700x700.jpg">
+
+<div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Blackforest</h3>
+             <p class="text-red-600 font-bold text-lg italic">$30/kg</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+       
+                
+            </section>
+    
+
+
+
+
+
+    <section class="py-16 bg-white">
+      <div class="text-center mb-10">
+        <h2 class="text-4xl font-bold text-gray-800 mb-2">Cake Fillings</h2>
+        <div class="flex justify-center">
+          <div class="w-10 border-t-2 border-red-500 mb-2"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6 md:px-16">
+        <!-- Card 1 -->
+        <div class="bg-white shadow-lg rounded-2xl overflow-hidden text-center hover:shadow-xl transition">
+          <img
+            src="https://cakery.weblium.site/res/5cf4fa65cb00d50023da97a8/5d025be1354cc90024c931ce_optimized_1396_c1396x930-0x0.webp"
+            alt="Vanilla Tenderness" class="w-full h-60 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Vanilla Tenderness</h3>
+            <p class="text-red-600 font-bold text-lg italic">$20/kg</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white shadow-lg rounded-2xl overflow-hidden text-center hover:shadow-xl transition">
+          <img
+            src="https://cakery.weblium.site/res/5cf4fa65cb00d50023da97a8/5d0b5a2cdd37f700231bb34f_optimized_1396_c1396x930-0x0.webp"
+            alt="Strawberry Summer" class="w-full h-60 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Strawberry Summer</h3>
+            <p class="text-red-600 font-bold text-lg italic">$25/kg</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white shadow-lg rounded-2xl overflow-hidden text-center hover:shadow-xl transition">
+          <img
+            src="https://cakery.weblium.site/res/5cf4fa65cb00d50023da97a8/5d0a00b31399820023acabc9_optimized_1397_c1397x930-0x0.webp"
+            alt="Pistachio Queen" class="w-full h-60 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Pistachio Queen</h3>
+            <p class="text-red-600 font-bold text-lg italic">$30/kg</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="contact" class="flex flex-col md:flex-row items-center justify-center min-h-screen bg-[#fff8f5] ">
+      <!-- Left Image Section -->
+      <div class="md:w-1/2 w-full flex justify-center">
+        <img src="https://cakery.weblium.site/res/5cf4fa65cb00d50023da97a8/5d0c991da48fa8002304c780_optimized.webp"
+          alt="Macarons" class="w-full h-full object-cover md:rounded-none rounded-t-2xl" />
+      </div>
+
+      <!-- Right Form Section -->
+      <div class="md:w-1/2 w-full bg-white px-10 py-12 flex flex-col items-center text-center">
+        <h2 class="text-3xl md:text-4xl font-semibold text-gray-800 mb-2">
+          Handcrafted
+        </h2>
+        <h2 class="text-3xl md:text-4xl font-semibold text-gray-800 mb-2">
+          Sweets At
+        </h2>
+        <h2 class="text-3xl md:text-4xl font-semibold text-gray-800 mb-4">
+          Cake Hut
+        </h2>
+
+        <div class="w-10 border-t-2 border-red-400 mb-6"></div>
+
+        <p class="text-gray-600 mb-8 max-w-md">
+          Fill out the fields below, and we will contact you soon to take your order!
+        </p>
+
+        <form class="w-full max-w-md space-y-4">
+          <input type="text" placeholder="Name"
+            class="w-full px-5 py-3 rounded-full bg-gray-100 focus:outline-none focus:ring-2 focus:ring-red-400" />
+          <input type="tel" placeholder="Phone number"
+            class="w-full px-5 py-3 rounded-full bg-gray-100 focus:outline-none focus:ring-2 focus:ring-red-400" />
+          <button type="submit"
+            class="w-full py-3 bg-red-600 text-white font-semibold rounded-full hover:bg-red-700 transition">
+            I want a cake!
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bg-white py-10 text-center">
+      <!-- Logo / Title -->
+      <div class="flex justify-center items-center space-x-2">
+        <h1 class="text-2xl font-semibold text-gray-700 font-cursive">
+          cake Hut
+        </h1>
+        <!-- Cupcake icon (example using Heroicons) -->
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ef4444"
+          class="w-6 h-6">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M12 3c2.28 0 4 1.72 4 4 0 1.03-.42 2.04-1.17 2.83a6.97 6.97 0 01-5.66 2.34 6.97 6.97 0 01-5.66-2.34A3.992 3.992 0 018 7c0-2.28 1.72-4 4-4zM4 14h16v3a4 4 0 01-4 4H8a4 4 0 01-4-4v-3z" />
+        </svg>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="flex justify-center space-x-6 mt-4 text-gray-600">
+        <li><a href="#" class="hover:text-red-500 transition">About</a></li>
+        <li><a href="#" class="hover:text-red-500 transition">Sweets</a></li>
+        <li><a href="#" class="hover:text-red-500 transition">Fillings</a></li>
+        <li><a href="#" class="hover:text-red-500 transition">Contacts</a></li>
+      </ul>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center space-x-4 mt-6">
+        <a href="#" class="p-2 bg-red-50 rounded-md hover:bg-red-100">
+          <i class="fab fa-facebook-f text-red-500"></i>
+        </a>
+        <a href="#" class="p-2 bg-red-50 rounded-md hover:bg-red-100">
+          <i class="fab fa-instagram text-red-500"></i>
+        </a>
+        <a href="#" class="p-2 bg-red-50 rounded-md hover:bg-red-100">
+          <i class="fab fa-youtube text-red-500"></i>
+        </a>
+      </div>
+    </footer>
+
+
+
+
+</body>
+
+</html>
+
+<!-- content -->
+<!-- footer -->
+</body>
+
+</html>
